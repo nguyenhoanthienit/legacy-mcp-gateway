@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Gateway.Adapters/Gateway.Adapters.csproj" />
+    <Project Path="src/Gateway.McpServer/Gateway.McpServer.csproj" />
+    <Project Path="src/LegacySoap.Fake/LegacySoap.Fake.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Gateway.Tests/Gateway.Tests.csproj" />
+  </Folder>
+</Solution>
